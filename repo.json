@@ -1,0 +1,33 @@
+{
+  "name": "geodox",
+  "payloads": [
+    {
+      "id": "wh-bridge",
+      "name": "Welcome Hub Bridge",
+      "filename": "wh_bridge.elf",
+      "url": "https://github.com/geodox/ps5-wh-widgets/releases/download/26.11.28beta/wh_bridge.elf",
+      "description": "Custom native-backed widgets in the PS5 Welcome Hub (drop unzipped widgets into /data/wh-widgets/).",
+      "version": "26.11.28beta",
+      "last_update": "2026-11-29",
+      "category": "Customization",
+      "checksum": "33f73d8602c0b31549599eb5ce8c1c5302d5e9e35e878d968cccd98fbdde58e4",
+      "author": "geodox",
+      "source": "https://github.com/geodox/ps5-wh-widgets",
+      "details_url": "https://raw.githubusercontent.com/geodox/ps5-wh-widgets/main/README.md"
+    },
+    {
+      "id": "ps5-discord-ng",
+      "name": "ps5-discord-ng",
+      "filename": "ps5-discord-ng.elf",
+      "url": "https://github.com/geodox/ps5-discord-ng/releases/download/26.12.4a-beta/ps5-discord-ng.elf",
+      "description": "Discord Game Base voice chat without PSN, plus native 1080p60 Go Live streaming with DAVE E2EE.",
+      "version": "26.12.4a-beta",
+      "last_update": "2026-12-04",
+      "category": "Social",
+      "checksum": "452a623f02cc0b48515eda04ccd732f8af42bfe1ace47825d39a5216cf61b037",
+      "author": "geodox",
+      "source": "https://github.com/geodox/ps5-discord-ng",
+      "details_url": "https://raw.githubusercontent.com/geodox/ps5-discord-ng/main/README.md"
+    }
+  ]
+}
